@@ -1,0 +1,6 @@
+task,holdout_tissues,model,R2,MAE_years,RMSE_years
+unseen_tissue_age_acceleration,"brain,liver",Null zero-acceleration baseline,-0.00011478173747780929,4.210051952694128,5.024768488677174
+unseen_tissue_age_acceleration,"brain,liver",Pure ML expression RF,0.788261758793729,1.8455662829681039,2.3120157294003043
+unseen_tissue_age_acceleration,"brain,liver",Pure ML expression Ridge,0.8104334810771513,1.7298179954690192,2.1876203328647934
+unseen_tissue_age_acceleration,"brain,liver",Hybrid GNN-ODE summary Ridge,0.779223707874116,1.8800553470433596,2.3608443298087174
+unseen_tissue_age_acceleration,"brain,liver",Hybrid GNN-ODE summary GB,0.7634847031156542,1.9363118394673318,2.443547304762123

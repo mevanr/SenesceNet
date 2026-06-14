@@ -1,0 +1,4 @@
+task,model,AUROC,AUPRC,Accuracy
+disease_risk_transfer,Pure ML expression logistic,0.7401215805471124,0.7945308433333065,0.7466666666666667
+disease_risk_transfer,Hybrid GNN-ODE logistic,0.7650075987841946,0.836906993349325,0.74
+disease_risk_transfer,Hybrid GNN-ODE RF,0.7976823708206686,0.8258399904555447,0.7733333333333333

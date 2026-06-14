@@ -1,0 +1,5 @@
+task,n_train,model,AUROC,AUPRC,Accuracy
+low_sample_disease_risk_transfer,120,Pure ML expression logistic,0.7690740740740742,0.8297231337899247,0.7416666666666667
+low_sample_disease_risk_transfer,120,Pure ML expression RF,0.8185,0.8615015630024557,0.7604166666666666
+low_sample_disease_risk_transfer,120,Hybrid GNN-ODE logistic,0.8148518518518518,0.8658597592259761,0.75625
+low_sample_disease_risk_transfer,120,Hybrid GNN-ODE RF,0.7965,0.8592637327970876,0.7625

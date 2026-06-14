@@ -1,0 +1,21 @@
+{
+  "random_seed": 42,
+  "n_reference": 1200,
+  "n_disease": 600,
+  "n_senescence_genes": 51,
+  "n_background_expression_genes": 300,
+  "tissues": [
+    "blood",
+    "liver",
+    "lung",
+    "brain",
+    "colon",
+    "muscle"
+  ],
+  "diseases": [
+    "cancer_like",
+    "cardiometabolic_like",
+    "neurodegenerative_like"
+  ],
+  "interpretation": "Synthetic benchmark only; intended to demonstrate software concept, not biological discovery."
+}

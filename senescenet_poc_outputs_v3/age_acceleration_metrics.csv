@@ -1,0 +1,5 @@
+task,model,R2,MAE_years,RMSE_years
+age_acceleration_prediction,Null zero-acceleration baseline,-0.00028022755198131577,4.2317717959241055,4.967448720498083
+age_acceleration_prediction,Pure ML expression RF,0.7849947783261426,1.8333283698472167,2.303016524676644
+age_acceleration_prediction,Hybrid GNN-ODE Ridge,0.8102931129813153,1.7203437556703582,2.163286794563047
+age_acceleration_prediction,Hybrid GNN-ODE GradientBoosting,0.8054746825466277,1.770943549589051,2.190587558666689

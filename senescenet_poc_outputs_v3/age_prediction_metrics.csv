@@ -1,0 +1,5 @@
+task,model,R2,MAE_years,RMSE_years
+biological_age_prediction,Chronological age only,0.9564836945133269,4.2317717959241055,4.967448720498083
+biological_age_prediction,Pure ML expression RF,0.9113635975933979,5.650581888540758,7.089464699210653
+biological_age_prediction,Hybrid GNN-ODE Ridge,0.9380337149871103,4.842866792897386,5.92768496238835
+biological_age_prediction,Hybrid GNN-ODE GradientBoosting,0.939631892066973,4.623593919617365,5.850744947810999
